@@ -1,0 +1,26 @@
+digraph proof {
+graph [rankdir=TB,ranksep=0.45,nodesep=0.25,pad=0.25,bgcolor="#ffffff",labelloc=t,fontname="DejaVu Sans",fontsize=14,label="Sat(Boffa-ZF) → Sat(CAMPH) ∧ Sat(NF) — foundational dependencies"];
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=10,margin="0.12,0.09",color="#8da4af"];
+edge [color="#687f8c",arrowsize=0.65,fontname="DejaVu Sans",fontsize=8];
+"Classical.choice" [label="Classical.choice",tooltip="Classical.choice",fillcolor="#e9e1fa",URL="https://github.com/leanprover/lean4/blob/v4.24.0/src/lean/Init/Prelude.lean#L775",target="_blank"];
+"Classical.propDecidable" [label="Classical.propDecidable",tooltip="Classical.propDecidable",fillcolor="#e8eff5",URL="https://github.com/leanprover/lean4/blob/v4.24.0/src/lean/Init/Classical.lean#L79",target="_blank"];
+"Quot.sound" [label="Quot.sound",tooltip="Quot.sound",fillcolor="#e9e1fa",URL="https://github.com/leanprover/lean4/blob/v4.24.0/src/lean/Init/Core.lean#L1761",target="_blank"];
+"StrictHomogeneity.ExactFO.Source.model_to_semantics" [label="ExactFO.Source.model_to_semantics",tooltip="StrictHomogeneity.ExactFO.Source.model_to_semantics",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/ExactBoffa.lean#L138",target="_blank"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked" [label="Boffa-ZF → marked hierarchy",tooltip="StrictHomogeneity.Marked.Exact.boffa_to_marked",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedExact.lean#L212",target="_blank"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF" [label="Combined satisfiability theorem",tooltip="StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedInterpretation.lean#L139",target="_blank"];
+"StrictHomogeneity.Marked.Rank.final" [label="Final theorem: relative satisfiability",tooltip="StrictHomogeneity.Marked.Rank.final",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedRank.lean#L64",target="_blank"];
+"StrictHomogeneity.Marked.singleF" [label="Marked.singleF",tooltip="StrictHomogeneity.Marked.singleF",fillcolor="#e8eff5",URL="../../StrictHomogeneity/MarkedConstruction.lean#L289",target="_blank"];
+"funext" [label="funext",tooltip="funext",fillcolor="#d9f3e2",URL="https://github.com/leanprover/lean4/blob/v4.24.0/src/lean/Init/Core.lean#L2253",target="_blank"];
+"propext" [label="propext",tooltip="propext",fillcolor="#e9e1fa",URL="https://github.com/leanprover/lean4/blob/v4.24.0/src/lean/Init/Core.lean#L1570",target="_blank"];
+"Classical.propDecidable" -> "Classical.choice" [label="proof/value"];
+"StrictHomogeneity.ExactFO.Source.model_to_semantics" -> "funext" [label="proof/value"];
+"StrictHomogeneity.ExactFO.Source.model_to_semantics" -> "propext" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked" -> "StrictHomogeneity.ExactFO.Source.model_to_semantics" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked" -> "StrictHomogeneity.Marked.singleF" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF" -> "StrictHomogeneity.Marked.Exact.boffa_to_marked" [label="proof/value"];
+"StrictHomogeneity.Marked.Rank.final" -> "StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF" [label="proof/value"];
+"StrictHomogeneity.Marked.singleF" -> "Classical.propDecidable" [label="proof/value"];
+"funext" -> "Quot.sound" [label="proof/value"];
+premise [label="Assumption: Sat(Boffa-ZF)",fillcolor="#ffedc4"];
+"StrictHomogeneity.Marked.Rank.final" -> premise [style=dashed,label="explicit premise"];
+}

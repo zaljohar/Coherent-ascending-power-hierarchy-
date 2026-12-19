@@ -64,3 +64,18 @@ Apply pure Separation on the tier of the comprehension variable. Its extension i
 Relative syntactic consistency follows by the ordinary first-order soundness and completeness theorem. The formal endpoints are semantic satisfiability implications, not a mechanized proof calculus and Gödel-numbered Con predicate. Classical.choice in the Lean metatheory is not the Axiom of Choice in the object theory.
 
 Toolchain: Lean 4.24.0, mathlib v4.24.0 (manifest pinned). To verify, obtain the mathlib cache, then run `bash scripts/verify.sh`. This checks each project module in dependency order with `--trust=0` and performs a transitive logical-axiom audit. The final allowed logical axioms are propext, Classical.choice, and Quot.sound.
+
+## Dependency graph
+
+![Proof dependency paths](docs/dependency-graph/overview.svg)
+
+[Open the offline proof explorer](docs/dependency-graph/index.html) ·
+[Proof paths (SVG)](docs/dependency-graph/overview.svg) ·
+[Foundations (SVG)](docs/dependency-graph/foundations.svg) ·
+[Graph audit](docs/dependency-graph/audit.json)
+
+The explorer shows checked declaration references reachable from the thirteen
+audited endpoints, with searchable names, exact project signatures, direct
+and reverse dependencies, and traces from the final theorem. The CI workflow
+uploads both the kernel verification evidence and the graph explorer as
+separate artifacts, with source links pinned to the checked commit. The successful default-branch workflow also publishes the explorer through GitHub Pages. Enable **Settings → Pages → Source: GitHub Actions** before the first deployment. See [reproduction details](tools/proofgraph/README.md).

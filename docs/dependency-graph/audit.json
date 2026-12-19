@@ -1,0 +1,194 @@
+{
+  "status": "pass",
+  "root": "StrictHomogeneity.Marked.Rank.final",
+  "statement": "Sat(Boffa-ZF) → Sat(CAMPH) ∧ Sat(NF)",
+  "signature": "StrictHomogeneity.Marked.Rank.BoffaZF.IsSatisfiable →\n  StrictHomogeneity.Marked.Exact.Theory.IsSatisfiable ∧ StrictHomogeneity.WeakBoffa.NFTheory.IsSatisfiable",
+  "premises": [
+    {
+      "name": "h",
+      "type": "StrictHomogeneity.Marked.Rank.BoffaZF.IsSatisfiable"
+    }
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "targets": [
+    "StrictHomogeneity.Untagged.ZFKit.NatDomain.boffa_not_finite",
+    "StrictHomogeneity.WeakBoffa.ascending",
+    "StrictHomogeneity.Marked.disjoint",
+    "StrictHomogeneity.Marked.recodes_mem",
+    "StrictHomogeneity.Marked.singleF_step",
+    "StrictHomogeneity.Marked.Hierarchy.predication",
+    "StrictHomogeneity.Marked.Hierarchy.comprehension",
+    "StrictHomogeneity.Marked.Exact.boffa_to_marked",
+    "StrictHomogeneity.Marked.Exact.interpret_model",
+    "StrictHomogeneity.Marked.Exact.interpreted_empty",
+    "StrictHomogeneity.Marked.Exact.marked_to_NF",
+    "StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF",
+    "StrictHomogeneity.Marked.Rank.final"
+  ],
+  "otherAuditRoots": [
+    "StrictHomogeneity.Marked.Exact.interpreted_empty"
+  ],
+  "repo": null,
+  "sha": null,
+  "total": 7385,
+  "project": 752,
+  "edges": 90338,
+  "rootReachable": 7383,
+  "overview": [
+    [
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked",
+      "StrictHomogeneity.Marked.Exact.realized"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked",
+      "StrictHomogeneity.Untagged.ZFKit.NatDomain.boffa_not_finite"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked",
+      "StrictHomogeneity.WeakBoffa.ascending"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF",
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF",
+      "StrictHomogeneity.Marked.Exact.marked_to_NF"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.interpret_model",
+      "StrictHomogeneity.Marked.Hierarchy.comprehension"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.marked_to_NF",
+      "StrictHomogeneity.Marked.Exact.interpret_model"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.realized",
+      "StrictHomogeneity.Marked.disjoint"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.realized",
+      "StrictHomogeneity.Marked.singleF_step"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.realized",
+      "StrictHomogeneity.Marked.steps_coherent"
+    ],
+    [
+      "StrictHomogeneity.Marked.Hierarchy.comprehension",
+      "StrictHomogeneity.Marked.Hierarchy.predication"
+    ],
+    [
+      "StrictHomogeneity.Marked.Rank.final",
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF"
+    ],
+    [
+      "StrictHomogeneity.Marked.steps_coherent",
+      "StrictHomogeneity.Marked.recodes_mem"
+    ]
+  ],
+  "foundations": [
+    [
+      "Classical.propDecidable",
+      "Classical.choice"
+    ],
+    [
+      "StrictHomogeneity.ExactFO.Source.model_to_semantics",
+      "funext"
+    ],
+    [
+      "StrictHomogeneity.ExactFO.Source.model_to_semantics",
+      "propext"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked",
+      "StrictHomogeneity.ExactFO.Source.model_to_semantics"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked",
+      "StrictHomogeneity.Marked.singleF"
+    ],
+    [
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF",
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked"
+    ],
+    [
+      "StrictHomogeneity.Marked.Rank.final",
+      "StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF"
+    ],
+    [
+      "StrictHomogeneity.Marked.singleF",
+      "Classical.propDecidable"
+    ],
+    [
+      "funext",
+      "Quot.sound"
+    ]
+  ],
+  "graphSha256": "a802262794c4d9ea3a5d6632729f20d6adedef847d795030093a0e627022c4a5",
+  "sourceSha256": {
+    "StrictHomogeneity/BoffaFinite.lean": "f2d27996a36694378e976d2eb031c967774302194cdf9bbd03dd567a0cd80656",
+    "StrictHomogeneity/BoffaPermutations.lean": "4409705f3dc39cc47dbc14eec62cc653d1fd9d4d81dd46a33e47fb170e940c0c",
+    "StrictHomogeneity/BoffaSeed.lean": "aac1ca8fb1611bdd0023bb9801790e67d88dc6bdc623fcf0960f5b994a42093c",
+    "StrictHomogeneity/CardinalTransport.lean": "a86b90735e7ef02ff419115e5e50e4493e5c4ef125a9138aadcfca530fc3315b",
+    "StrictHomogeneity/CoherentTagged.lean": "ad0a6e11485d12c03fb5b04467fbf5edc6decc6dd71535cf82670dff6a177589",
+    "StrictHomogeneity/DefinableBijections.lean": "d6fc2f49e81d141cc7053e019789bc59b53ef3e97d1c7cc33b66cb2f80a40832",
+    "StrictHomogeneity/DefinableMaps.lean": "08c2054e9205d2c4257013da0b280c2106a2af96fc43c5d98a2b3e92c53b7820",
+    "StrictHomogeneity/Endpoints.lean": "d23e94e968c9e20ae47419495bf96e3d3af251894db9a1dc9a7e8a6eb0c53b81",
+    "StrictHomogeneity/Equivalence.lean": "a317de1b7aceb4358e7ffc88726b5d5e9f508c569c57726c50c3b6cd4ce86c84",
+    "StrictHomogeneity/ExactBoffa.lean": "31314884c510f38b875509b3950beef723a9ed31b6afcf8e40154da572466993",
+    "StrictHomogeneity/ExactCTIPH.lean": "479ce1303624f53a61864cd12601afd813269edb8a389115ecb5108e9ba13686",
+    "StrictHomogeneity/ExactZF.lean": "21d0f59b05201fc23332d99f9ab7c299a98664b10262564b97e534267a510ce5",
+    "StrictHomogeneity/FiniteBoffa.lean": "e0ff17c92db0d4da4aa374f745efed77ae0df47ddc1d00b472b3c9c3a558e97b",
+    "StrictHomogeneity/FinitePowerColor.lean": "36b4b98ea90ad7b6dd490f02fbf838f7bfcab12d31c23ff7f9b15a72225b90c6",
+    "StrictHomogeneity/FirstOrder.lean": "48dec42e26eb6344afa610bc06d8d397e2bd213442dfb4f9129dc3d11a5bb121",
+    "StrictHomogeneity/InternalCardinals.lean": "43c95dc617575d303d2431993dfd6128ed919121a7f58f7502e0005cc59981b1",
+    "StrictHomogeneity/InternalFibers.lean": "1952c64c24d65edd91f4b4366ab013f127cc389c6ae6ad5d3e3baa386ef7a100",
+    "StrictHomogeneity/InternalFinite.lean": "1bb2d8d447d76464d9cb5697d0df75b7ac5071314983c497f1628c2bf1756278",
+    "StrictHomogeneity/InternalOmega.lean": "8992152be3e66903d9a6aea88487a30c82fe1735dc478eb32ee67f79c026a60d",
+    "StrictHomogeneity/InternalPowers.lean": "6ed0699f078c3b760a5658961a5806a6dee1ada571ca87831c673184a4e97302",
+    "StrictHomogeneity/Main.lean": "6f1c7b87a41759e9de391b5c5847aca3539366062b63673f8bd7685655db32ca",
+    "StrictHomogeneity/MarkedAscending.lean": "b39cccfc34527e95efb340bc929a03a71ffe4e57068e0d7b43f34aa37b5b4fd0",
+    "StrictHomogeneity/MarkedConstruction.lean": "96dc6ca136f48eab8e6cf7984b3dcdb02f481ebb0449b8fc0bb96bb11319b0d2",
+    "StrictHomogeneity/MarkedExact.lean": "d5ee70712f6ed2c0236ba3ecd80cfa43bcd369c7dd221ca2817a361c998e370a",
+    "StrictHomogeneity/MarkedInterpretation.lean": "48bc39e03f47b11326be1be55efd0d834de6646c5ccee4c00ec8608344e45384",
+    "StrictHomogeneity/MarkedRank.lean": "10687cbbe17cd71b4968ae62fe872d2d0285c0cba9b618ace62e2d9cd3e9c1fa",
+    "StrictHomogeneity/NonemptyBridge.lean": "b6638e95cad3323d4a95e2b41ad2a361cfa07a903a648435fd8e7bbc48b64fdd",
+    "StrictHomogeneity/NonemptyChain.lean": "3f89975781a21119f1436c1c99ea3641f625378a9d243628ee642a76b6430156",
+    "StrictHomogeneity/NonemptyEndpoint.lean": "03b877e0c9cd4e91a9b73f6ffde132ac690c5c4f94281915c426a63496109936",
+    "StrictHomogeneity/NonemptyHierarchy.lean": "01711203842bd7df9a04d1deb5c002f2790899c50ecba5e12b1f35c04b9b2206",
+    "StrictHomogeneity/NonemptyPredication.lean": "d14048fccd10748aec9579a7334f189bdded333b37f3d4659750d38f2089ebc9",
+    "StrictHomogeneity/NonemptySeed.lean": "5e985d746549752729fd516618f70aadeb2aeec3a0b179a9c7ce4e258d77f640",
+    "StrictHomogeneity/PureReplacement.lean": "e039fad7a42f6f105e721c3dc9bbac7fe5a34bde45f23896ed897ff9366e0af6",
+    "StrictHomogeneity/Recoding.lean": "e022ae7e2540075558fcbd6f7017f955f3c6b81b8849a5a2495ea972041504d6",
+    "StrictHomogeneity/ScottBridge.lean": "8ffe785e472839ce2bdbb309e2505a52cd6285c503e8b7dee1f187e8ea7cdfd2",
+    "StrictHomogeneity/SeparationBridge.lean": "dd09ac080ce76c4f20e646c2e57a90b972551abcbb4fa2ddaaa6897d6cb8e373",
+    "StrictHomogeneity/SingleFEndpoint.lean": "1a46e205b4259c3631b4d64c39ccb118f4d09c4bb9cce896616784fa7ba68cc4",
+    "StrictHomogeneity/Syntax.lean": "c4a915e2cb1389eb344490a03d6ef81ecfcc0de80e58715199c9fab1d5311427",
+    "StrictHomogeneity/TaggedPredication.lean": "886a31f9f1da3249a60832010c7472999bce3d642f0436dcb56099be3861f717",
+    "StrictHomogeneity/Theory.lean": "956d6314eb8731c90f78e6c78385a279331c73033ff010568270a6f3bd454f18",
+    "StrictHomogeneity/Tower.lean": "359ada5ddb1b2b60e87f7a59e53b20f456e5086ddb4d42d9d66f4bb2e1cc6d61",
+    "StrictHomogeneity/TowerConsistency.lean": "44405ee4767b9f41280bd53131489fa00c87561fda4e79bf2cd0433905e0dedc",
+    "StrictHomogeneity/TypedAmbiguity.lean": "02320b51e4555b82d5b900eb088b45e58d6698394ea553294f1a142bdcfacd3a",
+    "StrictHomogeneity/Typing.lean": "21733bd35e45a73493d61d250f8be777ed07e10670e86d09d744bd194b34b6d6",
+    "StrictHomogeneity/WeakBoffa.lean": "7b7708aa9acdf5077ee47a1f8673fab020e0a5fdcefebeeb54871feb945cf2c9",
+    "StrictHomogeneity/ZFSource.lean": "28d844a07bd2cd7302c83f802d2a151b43f5d3cb5fde0574f111e52dbe5bd7f4",
+    "StrictHomogeneity.lean": "97f229656c5e9fe1c1dde14da3f5be8786d338e3452fb7836deeaf70afaf49a9",
+    "FinalAudit.lean": "cabc35f54836735b008f619cd05d7cda62911d94b6b5ed281c483e1d936bc9ef",
+    "lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "lakefile.toml": "97e85e4543127ac6297b88e6775d3994d3b8e2ce38f268057e41901489d86cb1",
+    "lake-manifest.json": "2a85fdb43e45603c3b5f4dcb29f1ee424e19fb4d5f3d0f112f1b33d30451de32"
+  },
+  "checks": [
+    "all references resolved",
+    "all 13 endpoints match Lean axiom sets and recorded kernel audit",
+    "exact final signature and sole explicit premise",
+    "every drawn proof edge is a checked declaration reference",
+    "all project source links valid"
+  ]
+}

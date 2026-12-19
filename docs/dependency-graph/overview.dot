@@ -1,0 +1,35 @@
+digraph proof {
+graph [rankdir=TB,ranksep=0.45,nodesep=0.25,pad=0.25,bgcolor="#ffffff",labelloc=t,fontname="DejaVu Sans",fontsize=14,label="Sat(Boffa-ZF) → Sat(CAMPH) ∧ Sat(NF) — proof paths"];
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=10,margin="0.12,0.09",color="#8da4af"];
+edge [color="#687f8c",arrowsize=0.65,fontname="DejaVu Sans",fontsize=8];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked" [label="Boffa-ZF → marked hierarchy",tooltip="StrictHomogeneity.Marked.Exact.boffa_to_marked",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedExact.lean#L212",target="_blank"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF" [label="Combined satisfiability theorem",tooltip="StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedInterpretation.lean#L139",target="_blank"];
+"StrictHomogeneity.Marked.Exact.interpret_model" [label="Interpretation in every target model",tooltip="StrictHomogeneity.Marked.Exact.interpret_model",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedInterpretation.lean#L13",target="_blank"];
+"StrictHomogeneity.Marked.Exact.interpreted_empty" [label="Unique interpreted empty set",tooltip="StrictHomogeneity.Marked.Exact.interpreted_empty",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedInterpretation.lean#L117",target="_blank"];
+"StrictHomogeneity.Marked.Exact.marked_to_NF" [label="Marked hierarchy → full NF",tooltip="StrictHomogeneity.Marked.Exact.marked_to_NF",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedInterpretation.lean#L134",target="_blank"];
+"StrictHomogeneity.Marked.Exact.realized" [label="Marked.Exact.realized",tooltip="StrictHomogeneity.Marked.Exact.realized",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedExact.lean#L135",target="_blank"];
+"StrictHomogeneity.Marked.Hierarchy.comprehension" [label="Full stratified comprehension",tooltip="StrictHomogeneity.Marked.Hierarchy.comprehension",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedAscending.lean#L113",target="_blank"];
+"StrictHomogeneity.Marked.Hierarchy.predication" [label="Pure predication lemma",tooltip="StrictHomogeneity.Marked.Hierarchy.predication",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedAscending.lean#L42",target="_blank"];
+"StrictHomogeneity.Marked.Rank.final" [label="Final theorem: relative satisfiability",tooltip="StrictHomogeneity.Marked.Rank.final",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedRank.lean#L64",target="_blank"];
+"StrictHomogeneity.Marked.disjoint" [label="Pairwise disjoint tiers",tooltip="StrictHomogeneity.Marked.disjoint",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedConstruction.lean#L198",target="_blank"];
+"StrictHomogeneity.Marked.recodes_mem" [label="Recoding preserves predication",tooltip="StrictHomogeneity.Marked.recodes_mem",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedConstruction.lean#L253",target="_blank"];
+"StrictHomogeneity.Marked.singleF_step" [label="Single coherent external F",tooltip="StrictHomogeneity.Marked.singleF_step",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedConstruction.lean#L295",target="_blank"];
+"StrictHomogeneity.Marked.steps_coherent" [label="Marked.steps_coherent",tooltip="StrictHomogeneity.Marked.steps_coherent",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/MarkedConstruction.lean#L278",target="_blank"];
+"StrictHomogeneity.Untagged.ZFKit.NatDomain.boffa_not_finite" [label="Internally infinite seed",tooltip="StrictHomogeneity.Untagged.ZFKit.NatDomain.boffa_not_finite",fillcolor="#d9f3e2",URL="../../StrictHomogeneity/FiniteBoffa.lean#L116",target="_blank"];
+"StrictHomogeneity.WeakBoffa.ascending" [label="Ordinary coherent powerset tower",tooltip="StrictHomogeneity.WeakBoffa.ascending",fillcolor="#e8eff5",URL="../../StrictHomogeneity/WeakBoffa.lean#L124",target="_blank"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked" -> "StrictHomogeneity.Marked.Exact.realized" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked" -> "StrictHomogeneity.Untagged.ZFKit.NatDomain.boffa_not_finite" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked" -> "StrictHomogeneity.WeakBoffa.ascending" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF" -> "StrictHomogeneity.Marked.Exact.boffa_to_marked" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF" -> "StrictHomogeneity.Marked.Exact.marked_to_NF" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.interpret_model" -> "StrictHomogeneity.Marked.Hierarchy.comprehension" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.marked_to_NF" -> "StrictHomogeneity.Marked.Exact.interpret_model" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.realized" -> "StrictHomogeneity.Marked.disjoint" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.realized" -> "StrictHomogeneity.Marked.singleF_step" [label="proof/value"];
+"StrictHomogeneity.Marked.Exact.realized" -> "StrictHomogeneity.Marked.steps_coherent" [label="proof/value"];
+"StrictHomogeneity.Marked.Hierarchy.comprehension" -> "StrictHomogeneity.Marked.Hierarchy.predication" [label="proof/value"];
+"StrictHomogeneity.Marked.Rank.final" -> "StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF" [label="proof/value"];
+"StrictHomogeneity.Marked.steps_coherent" -> "StrictHomogeneity.Marked.recodes_mem" [label="proof/value"];
+premise [label="Assumption: Sat(Boffa-ZF)",fillcolor="#ffedc4"];
+"StrictHomogeneity.Marked.Rank.final" -> premise [style=dashed,label="explicit premise"];
+}

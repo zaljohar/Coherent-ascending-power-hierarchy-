@@ -1,0 +1,10 @@
+Local graph extension verification:
+- Lean 4.24.0 --trust=0 FinalAudit.lean rerun: PASS, all 13 endpoint axiom reports matched the original kernel verification log.
+- Lean 4.24.0 --trust=0 Extract.lean: PASS, actual checked declaration references exported.
+- generate.py graph validation: PASS (7385 declarations, 90338 distinct source-target references, 13 audited endpoints).
+- check_site.py portable artifact validation: PASS, both SVGs and graph digest checked.
+- CI-style GitHub source-link generation: PASS with a synthetic revision in a separate test directory; no GitHub commit or Actions run has been made.
+- node --check and bash -n: PASS.
+- Graphviz rendering inspected locally.
+- All original Lean source and pinned toolchain/configuration files byte-identical.
+- Full interactive browser smoke test not run: Chromium executable unavailable in local runtime.
