@@ -1,0 +1,9 @@
+Fresh project-module rebuild completed successfully.
+Lean toolchain: leanprover/lean4:v4.24.0
+Mathlib: v4.24.0 (pinned package manifest).
+46 project dependency modules rebuilt from source using lean --trust=0.
+Root module and FinalAudit.lean also checked with --trust=0.
+The LEAN_PATH contained the fresh project's build output and existing compiled
+external mathlib dependencies, not previous project oleans.
+The transitive axiom audit passed on all 13 listed endpoints.
+No sorry/admit or custom axiom declarations were found by the audit.

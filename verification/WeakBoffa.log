@@ -1,0 +1,2 @@
+'StrictHomogeneity.WeakBoffa.NF_from_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.WeakBoffa.BoffaOver_to_NF' depends on axioms: [propext, Classical.choice, Quot.sound]

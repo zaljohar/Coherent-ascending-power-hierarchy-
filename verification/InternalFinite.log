@@ -1,0 +1,7 @@
+StrictHomogeneity/InternalFinite.lean:100:57: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵,̵h̵'̵,̵h̵x̵]̵[̲f̲,̲ ̲h̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

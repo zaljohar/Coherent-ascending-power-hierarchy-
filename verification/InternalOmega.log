@@ -1,0 +1,12 @@
+StrictHomogeneity/InternalOmega.lean:99:41: warning: This simp argument is unused:
+  ← Function.comp_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Inductive, A̵t̵o̵m̵.̵e̵v̵a̵l̵_̵r̵e̵n̵a̵m̵e̵,̵←̵ ̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵a̵s̵s̵o̵c̵,̵h̵v̵]̵A̲t̲o̲m̲.̲e̲v̲a̲l̲_̲r̲e̲n̲a̲m̲e̲,̲ ̲h̲v̲]̲
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/InternalOmega.lean:131:53: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

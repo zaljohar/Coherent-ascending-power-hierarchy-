@@ -1,0 +1,3 @@
+'StrictHomogeneity.Untagged.boffaZF_to_NF0_given_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.positivePower_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.delete_by_subshift' depends on axioms: [propext, Classical.choice, Quot.sound]

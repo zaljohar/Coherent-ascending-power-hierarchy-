@@ -1,0 +1,1 @@
+'StrictHomogeneity.permutationData_satisfiable_full' depends on axioms: [propext, Classical.choice, Quot.sound]

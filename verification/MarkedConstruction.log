@@ -1,0 +1,72 @@
+StrictHomogeneity/MarkedConstruction.lean:10:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.img_mem`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:29:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.sing_ne_zero`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:39:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.def_sing`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:40:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.def_tag`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:51:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.num_ne_zero`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:52:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.num_pos`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:74:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.marker_pos`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:95:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.full_spec`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:98:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.def_swap`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:151:23: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/MarkedConstruction.lean:231:23: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/MarkedConstruction.lean:231:25: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/MarkedConstruction.lean:232:31: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/MarkedConstruction.lean:232:33: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/MarkedConstruction.lean:234:27: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

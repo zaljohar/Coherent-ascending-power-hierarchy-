@@ -1,0 +1,17 @@
+StrictHomogeneity/DefinableBijections.lean:79:50: warning: This simp argument is unused:
+  dif_neg ha
+
+Hint: Omit it from the simp argument list.
+  simp only [hnot, false_or, ha, not_false_eq_true, hb, not_true_eq_false, false_and, and_false,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲or_false, exchange, d̵i̵f̵_̵n̵e̵g̵ ̵h̵a̵,̵ ̵dif_pos hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/DefinableBijections.lean:79:62: warning: This simp argument is unused:
+  dif_pos hb
+
+Hint: Omit it from the simp argument list.
+  simp only [hnot, false_or, ha, not_false_eq_true, hb, not_true_eq_false, false_and, and_false,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲or_false, exchange, dif_neg h̵a̵,̵ ̵d̵i̵f̵_̵p̵o̵s̵ ̵h̵b̵]̵h̲a̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.DefinableMaps.definable_seed_to_full' depends on axioms: [propext, Classical.choice, Quot.sound]

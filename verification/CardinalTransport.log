@@ -1,0 +1,1 @@
+'StrictHomogeneity.DefinableMaps.cardinal_shift_to_full' depends on axioms: [propext, Classical.choice, Quot.sound]

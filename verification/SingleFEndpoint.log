@@ -1,0 +1,4 @@
+'StrictHomogeneity.CoherentTagged.con_boffa_to_con_singleF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.CoherentTagged.con_boffa_to_singleF_and_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

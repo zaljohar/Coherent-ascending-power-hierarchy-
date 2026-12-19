@@ -1,0 +1,9 @@
+StrictHomogeneity/ExactBoffa.lean:89:145: warning: This simp argument is unused:
+  Fin.snoc_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵c̵o̵t̵t̵F̵O̵,̵S̵c̵o̵t̵t̵O̵f̵,̵s̵a̵t̵_̵i̵n̵f̵,̵s̵a̵t̵_̵e̵x̵,̵s̵a̵t̵_̵m̵e̵m̵,̵s̵a̵t̵_̵a̵l̵l̵,̵s̵a̵t̵_̵i̵f̵f̵,̵s̵a̵t̵_̵i̵m̵p̵,̵s̵a̵t̵_̵n̵o̵t̵,̵s̵a̵t̵_̵e̵q̵u̵i̵n̵o̵F̵O̵[̲s̲c̲o̲t̲t̲F̲O̲,̲ ̲S̲c̲o̲t̲t̲O̲f̲,̲ ̲s̲a̲t̲_̲i̲n̲f̲,̲ ̲s̲a̲t̲_̲e̲x̲,̲ ̲s̲a̲t̲_̲m̲e̲m̲,̲ ̲s̲a̲t̲_̲a̲l̲l̲,̲ ̲s̲a̲t̲_̲i̲f̲f̲,̲ ̲s̲a̲t̲_̲i̲m̲p̲,̲ ̲s̲a̲t̲_̲n̲o̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲s̲a̲t̲_̲e̲q̲u̲i̲n̲o̲F̲O̲ hp h̵e̵,̵e̵v̵a̵l̵_̵c̵o̵m̵p̵i̵l̵e̵A̵t̵,̵v̵a̵l̵_̵v̵,̵v̵a̵l̵_̵w̵k̵,̵F̵i̵n̵.̵s̵n̵o̵c̵_̵l̵a̵s̵t̵,̵F̵i̵n̵.̵s̵n̵o̵c̵_̵c̵a̵s̵t̵S̵u̵c̵c̵]̵h̲e̲,̲ ̲e̲v̲a̲l̲_̲c̲o̲m̲p̲i̲l̲e̲A̲t̲,̲ ̲v̲a̲l̲_̲v̲,̲ ̲v̲a̲l̲_̲w̲k̲,̲ ̲F̲i̲n̲.̲s̲n̲o̲c̲_̲l̲a̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.ExactFO.Source.boffaZF_to_CTIPH_and_NF' depends on axioms: [propext, Classical.choice, Quot.sound]

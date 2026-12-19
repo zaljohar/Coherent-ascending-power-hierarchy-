@@ -1,0 +1,1 @@
+'StrictHomogeneity.ExactZF.full_implies_global' depends on axioms: [propext, Classical.choice, Quot.sound]

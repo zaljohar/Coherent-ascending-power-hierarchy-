@@ -1,0 +1,1 @@
+'StrictHomogeneity.seed_to_full_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]

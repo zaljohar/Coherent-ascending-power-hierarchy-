@@ -1,0 +1,2 @@
+'StrictHomogeneity.TypedFml.ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.TypedFml.homogeneous_to_ambiguousTower' depends on axioms: [propext, Classical.choice, Quot.sound]

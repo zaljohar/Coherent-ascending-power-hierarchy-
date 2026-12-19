@@ -1,0 +1,18 @@
+StrictHomogeneity/ExactCTIPH.lean:76:19: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/ExactCTIPH.lean:270:37: warning: This simp argument is unused:
+  IsPowerSet
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵o̵w̵e̵r̵A̵x̵,̵P̵,̵h̵r̵e̵l̵,̵h̵n̵a̵m̵e̵,̵n̵a̵m̵e̵s̵,̵I̵s̵P̵o̵w̵e̵r̵S̵e̵t̵]̵[̲p̲o̲w̲e̲r̲A̲x̲,̲ ̲P̲,̲ ̲h̲r̲e̲l̲,̲ ̲h̲n̲a̲m̲e̲,̲ ̲n̲a̲m̲e̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/ExactCTIPH.lean:315:20: warning: unused variable `hne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'StrictHomogeneity.ExactFO.Target.exact_target_and_NF' depends on axioms: [propext, Classical.choice, Quot.sound]

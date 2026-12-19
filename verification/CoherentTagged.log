@@ -1,0 +1,3 @@
+'StrictHomogeneity.CoherentTagged.boffa_to_coherent_tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.CoherentTagged.Hierarchy.F_coherent' depends on axioms: [propext, Classical.choice]
+'StrictHomogeneity.CoherentTagged.Hierarchy.tier_extensional' depends on axioms: [propext, Classical.choice]

@@ -1,0 +1,12 @@
+StrictHomogeneity/NonemptyBridge.lean:17:18: warning: This simp argument is unused:
+  Atom.eval
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵x̵t̵e̵n̵d̵,̵h̵x̵,̵A̵t̵o̵m̵.̵e̵v̵a̵l̵]̵[̲e̲x̲t̲e̲n̲d̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/NonemptyBridge.lean:189:34: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'StrictHomogeneity.Untagged.relative_with_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.Hierarchy.NF0' depends on axioms: [propext, Classical.choice, Quot.sound]

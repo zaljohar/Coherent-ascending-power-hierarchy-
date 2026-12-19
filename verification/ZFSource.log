@@ -1,0 +1,1 @@
+'StrictHomogeneity.DefinableMaps.scott_from_pure_ZF' depends on axioms: [propext, Classical.choice, Quot.sound]
